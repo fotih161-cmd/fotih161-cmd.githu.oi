@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M_BUILD_COMPANY | Uylar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">M_BUILD_COMPANY</div>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#houses">Uylar</a>
+        <a href="#about">Biz haqimizda</a>
+    </nav>
+
+    <button class="login-btn" onclick="openLogin()">
+        Tizimga kirish
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Orzuingizdagi uyni toping</h1>
+        <p>Siz uchun eng yaxshi va zamonaviy uylar</p>
+        <a href="#houses" class="hero-btn">Uylarni ko'rish</a>
+    </div>
+</section>
+
+<section class="houses-section" id="houses">
+
+    <div class="section-title">
+        <h2>Bizning uylarimiz</h2>
+        <p>O'zingizga mos uyni tanlang</p>
+    </div>
+
+    <div class="houses-container" id="housesContainer">
+        <!-- Houses are created by JavaScript -->
+    </div>
+
+</section>
+
+<section class="about" id="about">
+    <h2>Biz haqimizda</h2>
+    <p>
+        M_BUILD_COMPANY — sizning orzuingizdagi uyni
+        topishingizga yordam beradigan kompaniya.
+    </p>
+</section>
+
+<footer>
+    <h3>M_BUILD_COMPANY</h3>
+    <p>© 2026 Barcha huquqlar himoyalangan.</p>
+</footer>
+
+
+<!-- LOGIN MODAL -->
+
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+
+        <h2 id="authTitle">Tizimga kirish</h2>
+        <p id="authDescription">Davom etish uchun hisobingizga kiring</p>
+
+        <form id="authForm">
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Ismingiz"
+                class="name-field"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email manzilingiz"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Parolingiz"
+                required
+                minlength="6"
+            >
+
+            <button type="submit" id="authSubmit">
+                Kirish
+            </button>
+        </form>
+
+        <p class="switch-auth" id="switchAuth">
+            Hisobingiz yo'qmi?
+            <span onclick="switchMode()">Ro'yxatdan o'tish</span>
+        </p>
+
+        <p id="authMessage"></p>
+    </div>
+</div>
+
+
+<!-- HOUSE DETAILS MODAL -->
+
+<div class="modal" id="detailsModal">
+    <div class="modal-content details-content">
+        <button class="close" onclick="closeDetails()">×</button>
+
+        <div id="detailsInformation"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
